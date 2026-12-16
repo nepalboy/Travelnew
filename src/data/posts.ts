@@ -19,6 +19,47 @@ export interface Post {
 
 export const posts: Post[] = [
 {
+  id: 'black-mountain-dec-15-2026-hike',
+  title: "Black Mountain — Dec 15, 2026 Hike",
+  date: 'Dec 15, 2026',
+  content: `
+### Impossibly Green
+
+Tuesday, December 15, 2026. I started the trail heading south, by the PQ water tank service road, walked the Manzanita Loop Trail, and climbed to the Black Mountain summit — 1,554 feet — and back down. The trails were impossibly green and still wet, the air was fresh, and visibility was so good I could see mountains in every direction and the ocean to the west.
+
+**4.13 miles · 2 hours 44 minutes · summit 1,554 ft**
+
+![Manzanita Loop Trail sign](/Travelnew/images/black-mountain/black-mountain-01.jpg)
+
+### The Climb
+
+From home in Rancho Peñasquitos I headed south past the PQ Water Tower service road to the Manzanita Loop Trail, then toward Hilltop Park and the Black Mountain Service Road, past the bike repair station, up Nighthawk Trail and Miner's Ridge to the summit. One stretch of trail was properly muddy, with deep bike-tire tracks. My first wildlife of the day: a butterfly, and some bees.
+
+![The muddy stretch on Nighthawk Trail](/Travelnew/images/black-mountain/black-mountain-02.jpg)
+
+### At the Summit
+
+I reached the summit at about 2:43 PM. Lunch at the top: one tangerine orange, two guava, one sparkling water, and one regular water. Then I took a full 360° series of photos and identified the peaks in every direction — Mt Woodson, Iron Mountain, Cuyamaca, Palomar, Cowles Mountain, and more. Straight west, the island on the horizon is San Clemente Island, with Santa Catalina Island to the west-northwest.
+
+![Black Mountain summit sign, 1,554 feet, with prayer flags](/Travelnew/images/black-mountain/black-mountain-cover.jpg)
+
+![Summit picnic with a view to the ocean](/Travelnew/images/black-mountain/black-mountain-03.jpg)
+
+![Full west from the summit — sun, ocean, and islands](/Travelnew/images/black-mountain/black-mountain-04.jpg)
+
+### The Way Down
+
+I descended the east side, followed Manzanita Loop Trail southbound to close the loop, and finished on the PQ Water Tower service road at 4:01 PM. Great. Amazing. Awesome. Beautiful.
+
+**Read the full interactive blog** — with the GPS track, timeline, all 43 photos, and the labelled, zoomable 360° summit panorama: [Black Mountain — Dec 15, 2026 Hike](https://muse.ai/s/iron-mountain-dec-15-2026-hike-yxw6xphxuixpzxza/e1HonH3KinfMvV_gbDjEUD70f7aigaEWQYacgjwz1fw)
+
+*this blog was written by Everest muse charm and verified by Ravi Dhungel, copy left 2015*
+`,
+  image: '/Travelnew/images/black-mountain/black-mountain-cover.jpg',
+  tags: ['Black Mountain', 'Hiking', 'San Diego', 'Manzanita Loop'],
+  location: 'Black Mountain, San Diego, CA',
+},
+{
   id: 'cowles-mountain-sunrise-hike',
   title: "Hiking Cowles Mountain in Dashain - Oct 2026",
   date: 'Oct 18, 2026',
