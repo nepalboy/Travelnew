@@ -51,13 +51,11 @@ I reached the summit at about 2:43 PM. Lunch at the top: one tangerine orange, t
 
 I descended the east side, followed Manzanita Loop Trail southbound to close the loop, and finished on the PQ Water Tower service road at 4:01 PM. Great. Amazing. Awesome. Beautiful.
 
-**Read the full interactive blog** — with the GPS track, timeline, all 43 photos, and the labelled, zoomable 360° summit panorama: [Black Mountain — Dec 15, 2026 Hike](https://muse.ai/s/iron-mountain-dec-15-2026-hike-yxw6xphxuixpzxza/e1HonH3KinfMvV_gbDjEUD70f7aigaEWQYacgjwz1fw)
-
-*this blog was written by Everest muse charm and verified by Ravi Dhungel, copy left 2015*
-
 ---
 
 ### [👉 Read the full interactive blog — GPS track, timeline, all 43 photos, and the labelled 360° summit panorama](https://muse.ai/s/iron-mountain-dec-15-2026-hike-yxw6xphxuixpzxza/e1HonH3KinfMvV_gbDjEUD70f7aigaEWQYacgjwz1fw)
+
+*this blog was written by Everest muse charm and verified by Ravi Dhungel, copy left 2015*
 `,
   image: '/Travelnew/images/black-mountain/black-mountain-cover.jpg',
   tags: ['Black Mountain', 'Hiking', 'San Diego', 'Manzanita Loop'],
