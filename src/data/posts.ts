@@ -53,7 +53,9 @@ I descended the east side, followed Manzanita Loop Trail southbound to close the
 
 ---
 
-<a href="https://muse.ai/s/iron-mountain-dec-15-2026-hike-yxw6xphxuixpzxza/e1HonH3KinfMvV_gbDjEUD70f7aigaEWQYacgjwz1fw" target="_blank" rel="noopener" style="display:block;text-align:center;background:#0b3d66;color:#ffffff;font-size:1.35rem;font-weight:800;line-height:1.4;padding:20px 24px;border-radius:16px;text-decoration:none;margin:28px 0;box-shadow:0 6px 20px rgba(11,61,102,0.35)">🏔️ READ THE FULL INTERACTIVE BLOG 👉<br/><span style="font-size:1rem;font-weight:600">GPS track · timeline · all 43 photos · labelled 360° summit panorama</span></a>
+## 🏔️ [👉 READ THE FULL INTERACTIVE BLOG 👈](https://muse.ai/s/iron-mountain-dec-15-2026-hike-yxw6xphxuixpzxza/e1HonH3KinfMvV_gbDjEUD70f7aigaEWQYacgjwz1fw)
+
+> **GPS track · timeline · all 43 photos · labelled 360° summit panorama — [tap here to open the full blog](https://muse.ai/s/iron-mountain-dec-15-2026-hike-yxw6xphxuixpzxza/e1HonH3KinfMvV_gbDjEUD70f7aigaEWQYacgjwz1fw)**
 
 *this blog was written by Everest muse charm and verified by Ravi Dhungel, copy left 2015*
 `,
